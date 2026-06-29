@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Recorridos via Japon</title>
+    <style>
+      body{font-family:Arial;background:#ffffff;margin:20px;}
+      header{background:#ff5454;color:rgb(255, 255, 255);padding:20px;text-align:center;}
+      section{background:rgb(255, 146, 146);padding:15px;margin-top:15px;border-radius:10px;}
+      button{background:#ff0000;padding:10px;border:none;border-radius:8px;cursor:pointer;}
+    </style>
+  </head>
+  
+  <body>
+    <header>
+      <h1>Recorridos guiados por el pais del sol naciente</h1>
+      <p>Explora el pais con guías que faciliten tu estadia</p>
+    </header>
+    
+    <section>
+      <h2>Guias mas sugeridas</h2>
+      <p>Descubre las guias y destinos turisticos mas visitados por los usuarios.</p>
+      <button onclick="mostrarMensaje()">Descubra opciones</button>
+      <p id="mensaje"></p>
+    </section>
+    
+    <section>
+      <h2>Contacto</h2>
+      <p>Correo: marcosdp@gmail.com</p>
+      <p>Red social: Japantour.may</p>
+    </section>
+
+    <script>
+      function mostrarMensaje(){
+        document.getElementById('mensaje').innerHTML='Osaka y Tokyo como destinos principales.';
+      }
+    </script>
+  </body>
+</html>
